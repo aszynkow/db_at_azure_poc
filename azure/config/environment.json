@@ -1,0 +1,48 @@
+{
+  "file_purpose": "This file abstracts the input variable values to a JSON schema removing the Terraform/variables dependency. Parameters specified in this file are applicable for a specific stage or environment.",
+  "input_parameters": {
+    "common_tags": {
+        "version": "1.0.1"
+    },
+    "az_region": "australiaeast",
+    "az_zone": "2",
+    "resource_group": "",
+    "virtual_network_name": "",
+    "delegated_subnet_name": "",
+    "virtual_network_address_space": "10.0.0.128/26, 10.0.0.192/27, 10.0.0.0/24",
+    "delegated_subnet_address_prefix": "10.200.0.0/26",
+    "vnetID": "",
+    "subnetID": "",
+    "exadata_infrastructure_name": "ExaInfraPilot",
+    "exadata_infrastructure_compute_count": 2,
+    "exadata_infrastructure_storage_count": 3,
+    "exadata_infrastructure_shape": "Exadata.X11M",
+    "exadata_infra_databaseServerType": "X11M",
+    "exadata_infra_storageServerType": "X11M-HC",
+    "exadata_infrastructure_maintenance_window": {
+      "patching_mode": "Rolling",
+      "preference": "NoPreference"
+    },
+    "cluster_name": "VMCPOC1",
+    "cluster_hostname": "vm",
+    "cluster_gi_version": "23.0.0.0",
+    "cluster_cpu_core_count": 8,
+    "cluster_data_collection_options_is_diagnostics_events_enabled": true,
+    "cluster_data_collection_options_is_health_monitoring_enabled": true,
+    "cluster_data_collection_options_is_incident_logs_enabled": true,
+    "cluster_data_storage_percentage": 80,
+    "cluster_data_storage_size_in_tbs": 2,
+    "cluster_db_node_storage_size_in_gbs": 140,
+    "cluster_license_model": "LicenseIncluded",
+    "cluster_memory_size_in_gbs": 60,
+    "cluster_time_zone": "Australia/Melbourne",
+    "cluster_is_local_backup_enabled": false,
+    "cluster_is_sparse_diskgroup_enabled": false,
+    "cluster_ssh_public_keys": [
+      "ssh public....."
+    ],
+    "cluster_backup_subnet_cidr": "10.200.0.192/27",
+    "enable_database_delete": true,
+    "cluster_oci_zone_id": "ap-sydney-1"
+  }
+}
